@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detection | AI-Powered Truth Verification</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>FakeNews<strong>AI</strong></span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#checker" class="nav-link">Checker</a>
+                <a href="#stats" class="nav-link">Statistics</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>AI-Powered Detection</span>
+                </div>
+                <h1 class="hero-title">
+                    Combat Misinformation with
+                    <span class="gradient-text">Advanced AI</span>
+                </h1>
+                <p class="hero-description">
+                    Our state-of-the-art machine learning model achieves 99.76% accuracy in detecting fake news. 
+                    Protect yourself and others from misinformation with cutting-edge technology.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#checker" class="btn btn-primary">
+                        <i class="fas fa-search"></i>
+                        Check News Now
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">99.76%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Articles Analyzed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">ML Models</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-header">
+                        <i class="fas fa-newspaper"></i>
+                        <span>News Analysis</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="analysis-bar">
+                            <div class="bar-label">Authenticity</div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 98%"></div>
+                            </div>
+                            <div class="bar-value">98%</div>
+                        </div>
+                        <div class="analysis-bar">
+                            <div class="bar-label">Credibility</div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                            <div class="bar-value">95%</div>
+                        </div>
+                        <div class="analysis-bar">
+                            <div class="bar-label">Reliability</div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 97%"></div>
+                            </div>
+                            <div class="bar-value">97%</div>
+                        </div>
+                    </div>
+                    <div class="card-result">
+                        <i class="fas fa-check-circle"></i>
+                        <span>VERIFIED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Technology</h2>
+                <p>Understanding the science behind fake news detection</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Advanced algorithms trained on thousands of news articles to identify patterns in fake vs. real news content.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Sophisticated text analysis techniques including TF-IDF vectorization and linguistic pattern recognition.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>High Accuracy</h3>
+                    <p>Our Random Forest model achieves 99.76% accuracy with comprehensive cross-validation testing.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Real-time Detection</h3>
+                    <p>Instant analysis of news articles with confidence scores and detailed probability breakdowns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features</h2>
+                <p>Everything you need for reliable news verification</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightning-bolt"></i>
+                    </div>
+                    <h3>Instant Analysis</h3>
+                    <p>Get results in milliseconds with our optimized prediction pipeline</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Confidence Score</h3>
+                    <p>Detailed probability breakdown for both fake and real classifications</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Responsive design that works perfectly on all devices</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Trained on Big Data</h3>
+                    <p>Model trained on over 44,000 verified news articles</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Privacy First</h3>
+                    <p>Your data is processed securely and never stored</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-api"></i>
+                    </div>
+                    <h3>API Ready</h3>
+                    <p>Easy integration with existing applications via REST API</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Checker Section -->
+    <section id="checker" class="checker">
+        <div class="container">
+            <div class="section-header">
+                <h2>News Authenticity Checker</h2>
+                <p>Paste any news article or text to check its authenticity</p>
+            </div>
+            <div class="checker-container">
+                <div class="input-section">
+                    <!-- Tab Toggle -->
+                    <div class="input-tabs" style="display:flex; gap:10px; margin-bottom:16px;">
+                        <button id="tab-text" onclick="switchTab('text')" class="btn btn-primary" style="flex:1;">
+                            <i class="fas fa-edit"></i> Paste Text
+                        </button>
+                        <button id="tab-url" onclick="switchTab('url')" class="btn btn-secondary" style="flex:1;">
+                            <i class="fas fa-link"></i> From URL
+                        </button>
+                    </div>
+                    <!-- Text Input -->
+                    <div id="text-input-area">
+                        <div class="input-header"><i class="fas fa-edit"></i><span>Enter News Text</span></div>
+                        <textarea id="news-text"
+                        placeholder="Paste your news article or text here for analysis..."
+                        rows="8"></textarea>
+                        <div class="input-footer">
+                            <div class="text-counter"><span id="char-count">0</span> characters</div>
+                            <button id="check-btn" class="btn btn-primary">
+                                <i class="fas fa-search"></i> Analyze News
+                            </button>
+                        </div>
+                    </div>
+
+                     <!-- URL Input -->
+                    <div id="url-input-area" style="display:none;">
+                        <div class="input-header"><i class="fas fa-link"></i><span>Enter News URL</span></div>
+                            <input type="url" id="news-url"
+                                placeholder="https://www.example.com/news-article"
+                                style="width:100%; padding:12px; border-radius:8px; border:1px solid #ccc; font-size:15px; margin-bottom:12px;" />
+                            <div id="url-status" style="font-size:13px; color:#666; margin-bottom:8px;"></div>
+                            <div class="input-footer">
+                            <div></div>
+                            <button id="fetch-url-btn" class="btn btn-primary" onclick="fetchAndAnalyzeURL()">
+                                <i class="fas fa-globe"></i> Fetch & Analyze
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="result-section" id="result-section" style="display: none;">
+                    <div class="result-header">
+                        <i class="fas fa-analytics"></i>
+                        <span>Analysis Result</span>
+                    </div>
+                    <div class="result-content" id="result-content">
+                        <!-- Results will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="section-header">
+                <h2>Model Performance</h2>
+                <p>Our machine learning models' accuracy and performance metrics</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Random Forest</h3>
+                        <div class="stat-percentage">99.76%</div>
+                        <p>Best performing model with highest accuracy</p>
+                        <div class="progress-ring">
+                            <svg class="progress-ring-svg">
+                                <circle class="progress-ring-circle" r="40" cx="50" cy="50" style="stroke-dasharray: 251.2; stroke-dashoffset: 2.5;"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>SVM</h3>
+                        <div class="stat-percentage">99.33%</div>
+                        <p>Support Vector Machine with excellent precision</p>
+                        <div class="progress-ring">
+                            <svg class="progress-ring-svg">
+                                <circle class="progress-ring-circle" r="40" cx="50" cy="50" style="stroke-dasharray: 251.2; stroke-dashoffset: 16.8;"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Logistic Regression</h3>
+                        <div class="stat-percentage">98.71%</div>
+                        <p>Linear model with fast prediction speed</p>
+                        <div class="progress-ring">
+                            <svg class="progress-ring-svg">
+                                <circle class="progress-ring-circle" r="40" cx="50" cy="50" style="stroke-dasharray: 251.2; stroke-dashoffset: 32.4;"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Naive Bayes</h3>
+                        <div class="stat-percentage">94.03%</div>
+                        <p>Probabilistic model with good baseline performance</p>
+                        <div class="progress-ring">
+                            <svg class="progress-ring-svg">
+                                <circle class="progress-ring-circle" r="40" cx="50" cy="50" style="stroke-dasharray: 251.2; stroke-dashoffset: 150.2;"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Have questions or want to integrate our API?</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@fakenewsai.com</span>
+                    </div>
+                   
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Ponda, Goa, India</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>FakeNews<strong>AI</strong></span>
+                </div>
+                <p>© 2025 FakeNewsAI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Analyzing news content...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
